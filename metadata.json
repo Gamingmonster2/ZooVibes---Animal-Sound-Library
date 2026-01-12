@@ -1,0 +1,7 @@
+{
+  "name": "ZooVibes - Animal Sound Library",
+  "description": "An interactive animal sound library with educational facts, audio challenges, and a smart audio converter. Features live Wikipedia integration and high-quality visual aesthetics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
